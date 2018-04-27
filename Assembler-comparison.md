@@ -24,8 +24,11 @@ Because it was planned to assemble the genomes of multiple samples from several 
 |Total aligned length    |4,478,886  |  **4,590,963**  |   -  |
 |NG50    |125,891 |   **236,291** |  -   |
 |NA50 | 116,095  | **193,949** | - |
-|Memory | | |
-|Memory | | |
+|NA50 | 130,492  | **236,291** | - |
+|Missassemblies | 6 | **2** | - |
+|Scaffolds | 55 | **39** | - |
+|Memory | | | |
+|Memory | | | |
 
 #### Candida
 
