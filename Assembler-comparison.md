@@ -13,6 +13,16 @@ Because it was planned to assemble the genomes of multiple samples from several 
 
 #### E. coli K-12
 
+|Metric | MaSuRCA | SPAdes | Canu |
+|-------|---------|:-------:|-----|
+|N50    |test     |         |     |
+|N50    |test     |         |     |
+|N50    |test     |         |     |
+|N50    |test     |         |     |
+|N50    |test     |         |     |
+|Runtime|  |   |
+|Memory | | |
+
 #### Candida
 
 #### C. elegans
