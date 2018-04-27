@@ -17,12 +17,14 @@ Because it was planned to assemble the genomes of multiple samples from several 
 
 |Metric | MaSuRCA | SPAdes | Canu |
 |-------|---------|:-------:|-----|
-|N50    |test     |         |     |
-|N50    |test     |         |     |
-|N50    |test     |         |     |
-|N50    |test     |         |     |
-|N50    |test     |         |     |
-|Runtime|  |   |
+| **Genome statistics** |
+|Genome fraction (%)|95.593| **98.883** |   -  |
+|Duplication ratio |1.01      |   **1.001**  |  -   |
+|Largest alignment    |350,299 |     **539,289**    |   -  |
+|Total aligned length    |4,478,886  |  **4,590,963**  |   -  |
+|NG50    |125,891 |   **236,291** |  -   |
+|NA50 | 116,095  | **193,949** | - |
+|Memory | | |
 |Memory | | |
 
 #### Candida
