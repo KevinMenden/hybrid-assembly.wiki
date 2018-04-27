@@ -27,7 +27,7 @@ Because it was planned to assemble the genomes of multiple samples from several 
 |NA50 | 130,492  | **236,291** | - |
 |Missassemblies | 6 | **2** | - |
 |Scaffolds | 55 | **39** | - |
-|Runtime | 2m 37s| 7m 95s | |
+|Runtime | **2m 37s**| 7m 95s | |
 |Memory | | | |
 
 #### Candida
