@@ -4,6 +4,8 @@ on different datasets. This was mainly done with a low- to medium-coverage scena
 
 The choice which assembler to use depends also on the type of genome to be analyzed. Some tools might perform better on microbial genomes while others will perform better on large eukaryotic genomes.
 
+All statistics were calculated using QUAST. The assemblies were created using the tools from this pipeline.
+
 ## Low to medium coverage
 The following assemblies were made during the test-phase of the pipeline, because we wanted to now which assembler would perform best with the following coverages:
 * Short-reads: 20-40x
