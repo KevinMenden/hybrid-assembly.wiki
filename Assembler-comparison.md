@@ -28,7 +28,7 @@ Because it was planned to assemble the genomes of multiple samples from several 
 |Missassemblies | 6 | **2** | - |
 |Scaffolds | 55 | **39** | - |
 |Runtime | **2m 37s**| 7m 95s | |
-|Memory | **2.7 GB** | %.0 GB | |
+|Memory | **2.7 GB** | 5.0 GB | |
 
 #### Candida
 
